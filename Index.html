@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>snke_wrld | Streetwear</title>
+    <style>
+        /* Paleta de colores extraída de la imagen circular */
+        :root {
+            --bg-color: #2b2b2b;       /* Gris oscuro del fondo del círculo */
+            --primary-color: #a3deb8;  /* Verde menta de la serpiente */
+            --white: #ffffff;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Arial', sans-serif; /* Puedes cambiarla por una fuente urbana como Montserrat o Poppins */
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--white);
+        }
+
+        /* Encabezado e Identidad de Marca */
+        header {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 40px 20px;
+            border-bottom: 2px solid var(--primary-color);
+        }
+
+        .brand-identity {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
+
+        .logo-img {
+            width: 120px; /* Tamaño del logo */
+            height: 120px;
+            border-radius: 50%;
+            object-fit: cover;
+        }
+
+        h1 {
+            font-size: 3.5rem; /* Letra medianamente grande */
+            font-weight: 900;  /* Letra bien Bold */
+            color: var(--primary-color);
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        /* Navegación */
+        nav {
+            margin-top: 20px;
+        }
+
+        nav uL {
+            display: flex;
+            list-style: none;
+            gap: 30px;
+        }
+
+        nav a {
+            color: var(--white);
+            text-decoration: none;
+            font-weight: bold;
+            text-transform: uppercase;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: var(--primary-color);
+        }
+
+        /* Contenedor Principal (Estructura de la Tienda) */
+        main {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+
+        .section-title {
+            font-size: 2rem;
+            font-weight: bold;
+            margin-bottom: 30px;
+            color: var(--white);
+            border-left: 5px solid var(--primary-color);
+            padding-left: 10px;
+        }
+
+        /* Rejilla de Productos (Streetwear) */
+        .products-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+        }
+
+        .product-card {
+            background-color: #363636; /* Un tono ligeramente más claro para contraste */
+            border: 1px solid #444;
+            padding: 15px;
+            text-align: center;
+            border-radius: 4px;
+        }
+
+        .product-image-placeholder {
+            width: 100%;
+            height: 300px;
+            background-color: var(--bg-color);
+            border: 1px dashed var(--primary-color);
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #666;
+        }
+
+        .product-name {
+            font-weight: bold;
+            font-size: 1.1rem;
+            margin-bottom: 10px;
+        }
+
+        .product-price {
+            color: var(--primary-color);
+            font-weight: bold;
+            margin-bottom: 15px;
+        }
+
+        .buy-btn {
+            background-color: var(--primary-color);
+            color: var(--bg-color);
+            border: none;
+            padding: 10px 20px;
+            font-weight: bold;
+            text-transform: uppercase;
+            cursor: pointer;
+            width: 100%;
+            transition: background-color 0.3s;
+        }
+
+        .buy-btn:hover {
+            background-color: var(--white);
+        }
+
+        /* Pie de página */
+        footer {
+            text-align: center;
+            padding: 40px 20px;
+            margin-top: 60px;
+            border-top: 1px solid #444;
+            color: #888;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="brand-identity">
+            <img src="Screenshot_20260530-220633_Instagram.jpg" alt="Logo snke_wrld" class="logo-img">
+            <h1>snke_wrld</h1>
+        </div>
+        
+        <nav>
+            <ul>
+                <li><a href="#">Drop Reciente</a></li>
+                <li><a href="#">Hoddies</a></li>
+                <li><a href="#">T-Shirts</a></li>
+                <li><a href="#">Accesorios</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <h2 class="section-title">NUEVO DROP / COLECCIÓN</h2>
+            
+            <div class="products-grid">
+                <div class="product-card">
+                    <div class="product-image-placeholder">FOTO PRODUCTO 1</div>
+                    <div class="product-name">OVERSIZED HOODIE "S-01"</div>
+                    <div class="product-price">$75.00</div>
+                    <button class="buy-btn">Añadir al carrito</button>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image-placeholder">FOTO PRODUCTO 2</div>
+                    <div class="product-name">GRAFFITI GRAPHIC TEE</div>
+                    <div class="product-price">$35.00</div>
+                    <button class="buy-btn">Añadir al carrito</button>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image-placeholder">FOTO PRODUCTO 3</div>
+                    <div class="product-name">SNKE CARGO PANTS</div>
+                    <div class="product-price">$90.00</div>
+                    <button class="buy-btn">Añadir al carrito</button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 snke_wrld. Todos los derechos reservados.</p>
+    </footer>
+
+</body>
+</html>
